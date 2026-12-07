@@ -2,28 +2,28 @@
 class Zlodev < Formula
   desc "Local HTTPS reverse proxy with custom DNS and a terminal UI"
   homepage "https://github.com/vandot/zlodev"
-  version "0.8.2"
+  version "0.8.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vandot/zlodev/releases/download/v0.8.2/zlodev-darwin-arm64.tar.gz"
-      sha256 "f2b66f557cfbb600bbe6abe0267f9ab590c28e0f185e8a592ec67ad33f0af2ac"
+      url "https://github.com/vandot/zlodev/releases/download/v0.8.3/zlodev-darwin-arm64.tar.gz"
+      sha256 "04944c31a29f26a8c392be3aea6f5463688844466a8eaaf0ece30728d1fea688"
     end
     on_intel do
-      url "https://github.com/vandot/zlodev/releases/download/v0.8.2/zlodev-darwin-amd64.tar.gz"
-      sha256 "8f286cadb9f480ca26e54367e9557e14dcf2a883fed36301e281c509358180d3"
+      url "https://github.com/vandot/zlodev/releases/download/v0.8.3/zlodev-darwin-amd64.tar.gz"
+      sha256 "43ae718bf893a018fc0da6ae5d15d4aa20b15e97c6d0461e80a02124e8535576"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vandot/zlodev/releases/download/v0.8.2/zlodev-linux-arm64.tar.gz"
-      sha256 "7b8bdb80fa5456d0a652ba5cbf4bbf76cdde77003e16422422547f05d3b9a5c5"
+      url "https://github.com/vandot/zlodev/releases/download/v0.8.3/zlodev-linux-arm64.tar.gz"
+      sha256 "fcd65797f2298abd5456d306b7b3085a29d8af7e9aae5c4763b979bc638f2218"
     end
     on_intel do
-      url "https://github.com/vandot/zlodev/releases/download/v0.8.2/zlodev-linux-amd64.tar.gz"
-      sha256 "61b0bd4eec4b224160f92e969f75b2c60c7000392301241bf02a38a802340652"
+      url "https://github.com/vandot/zlodev/releases/download/v0.8.3/zlodev-linux-amd64.tar.gz"
+      sha256 "df2f239a6eb492ca55c8f19ee8d2eca6705444546144359578db7c3041250f11"
     end
   end
 
